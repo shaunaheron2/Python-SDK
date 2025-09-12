@@ -8,7 +8,9 @@ with open(path.join(this_directory, 'README.md'), encoding='utf-8') as f:
 requires = [           
           'requests>=2.25.1',
           'websocket-client<=0.57.0',
-          'yapf>=0.30.0'
+          'yapf>=0.30.0',
+          'langchain_community',
+          'langchain',
 ]
 
 setup(
@@ -38,3 +40,6 @@ setup(
   },
   python_requires=">=3.8",
 )
+
+
+# https://classes.cs.uchicago.edu/archive/2025/spring/20630-1/lab_03_hello_misty.html
